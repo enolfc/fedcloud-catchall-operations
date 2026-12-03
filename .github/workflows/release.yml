@@ -32,4 +32,6 @@ jobs:
           git config --global user.email "egibot@egi.eu"
           git config --global user.name "egibot"
       - name: Release
-        run: mise tasks run release
+        run: |
+          env
+          mise tasks run release
