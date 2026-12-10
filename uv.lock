@@ -1205,7 +1205,7 @@ wheels = [
 
 [[package]]
 name = "openstacksdk"
-version = "4.22.0"
+version = "4.25.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -1220,10 +1220,11 @@ dependencies = [
     { name = "platformdirs" },
     { name = "psutil" },
     { name = "pyyaml" },
+    { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/36/de/da119a0fd6ad3794ccc55c4723a50e6db415d495f77ae083622a275d94a3/openstacksdk-4.22.0.tar.gz", hash = "sha256:757f399346f804d0a70b83fead919c498521e509889cd8973ece5cf7a640e6f9", size = 1473175, upload-time = "2026-10-22T13:33:28.491Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9f/85/d7ec36842c3a32b88ea22569b07674af9e30d72e05d190386ea8fd3e2020/openstacksdk-4.25.0.tar.gz", hash = "sha256:23c3157032d142e2b6ad5e7582a307cbc513b240509ee2dfdcc8dea8773d2096", size = 1508898, upload-time = "2026-11-24T13:57:38.994Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/ce/62e8f3a5ffc6769dcc666826178a7bf572b8e01b41a74dc893203ed1d5ec/openstacksdk-4.22.0-py3-none-any.whl", hash = "sha256:e5aafe38e4c338bcb3844f1f446d7761c68477db8cec0e4bb91f4de9d35877c1", size = 2057402, upload-time = "2026-10-22T13:33:26.678Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/42/7c46cb72d9d6154d2d9e4fadc265e5adc9a06bf9f64d4f12bb9b3e4746a1/openstacksdk-4.25.0-py3-none-any.whl", hash = "sha256:a7eb1c330128d9fd776e57449e53e9949d1f7a6d53dd95525b3bbc9c2a686143", size = 2095301, upload-time = "2026-11-24T13:57:37.203Z" },
 ]
 
 [[package]]
@@ -1817,7 +1818,7 @@ wheels = [
 
 [[package]]
 name = "python-openstackclient"
-version = "10.5.0"
+version = "10.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cliff" },
@@ -1831,9 +1832,9 @@ dependencies = [
     { name = "requests" },
     { name = "stevedore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/22/71/6d547b55339323f2e1c681956baeb36559486c6dccb8b20aa9de03a5dbf5/python_openstackclient-10.5.0.tar.gz", hash = "sha256:a9c77b8d2b53a9413794daa5d60cbb4fa669af64799b704cfb96d75f2e002e8e", size = 1061432, upload-time = "2026-10-22T14:07:42.829Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/77/8f/7db6475d80e19ad8436c9a59c7cc97f369a5e882aa1310f9ac6d13577d94/python_openstackclient-10.6.0.tar.gz", hash = "sha256:abca80ab04e40c3045dcedeff55620b58ceb1a5cdb96f437be79f4add64d11b6", size = 1079914, upload-time = "2026-11-25T10:12:38.362Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/59/f9/fd7fc423783a9d20294c7270f8f0a49eee269e2b35c0e2783c6be6f5fa58/python_openstackclient-10.5.0-py3-none-any.whl", hash = "sha256:a31f7dfa25650bea045df42f3301677b344f2dd6cf9193d2531fe2725132685b", size = 1324069, upload-time = "2026-10-22T14:07:41.171Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/4c/f07d686c9de4ec934196eee77c8963ae1c3c16a47764c2c8a866c7e5f0dd/python_openstackclient-10.6.0-py3-none-any.whl", hash = "sha256:1b1f321820fb7a9f94f8119cd80827ab2e55da1afbff2eb8eb50f570d65f3d1c", size = 1350974, upload-time = "2026-11-25T10:12:37.058Z" },
 ]
 
 [[package]]
